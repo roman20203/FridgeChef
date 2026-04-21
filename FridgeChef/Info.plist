@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>FridgeChef uses the camera to scan your fridge and turn what you have into recipe ideas.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>FridgeChef lets you add existing fridge photos from your library when you do not want to use the camera.</string>
+	<key>PREMIUM_PRODUCT_ID</key>
+	<string>fridgechef.premium.monthly</string>
+	<key>OPENAI_API_KEY</key>
+	<string>$(OPENAI_API_KEY)</string>
+</dict>
+</plist>

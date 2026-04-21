@@ -9,9 +9,13 @@ import SwiftUI
 
 @main
 struct FridgeChefApp: App {
+    
+    @StateObject private var env = AppEnvironment()
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
+                .environmentObject(env)
         }
     }
 }

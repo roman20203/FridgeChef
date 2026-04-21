@@ -1,0 +1,51 @@
+{
+  "identifier" : "4C66E4D1-3A87-45A7-929A-6F36F5B2F53D",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "description" : "Unlimited scans, unlimited recipe regenerations, and saved ingredients.",
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "0A269A12-4A4B-4966-A527-24355E11E496",
+      "localizations" : [
+        {
+          "description" : "Unlimited scans, unlimited recipe regenerations, and saved ingredients.",
+          "displayName" : "FridgeChef Premium",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "fridgechef.premium.monthly",
+      "recurringSubscriptionPeriod" : "P1M",
+      "referenceName" : "FridgeChef Premium Monthly",
+      "subscriptionGroupID" : "215C2D79-951A-476D-9FA8-5AA0EDCB74B1",
+      "type" : "RecurringSubscription"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "D88C177A-440A-4A8C-858D-7FA3E67D7F20",
+    "_developerTeamID" : "0000000000",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 794966400,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_timeRate" : 0
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "215C2D79-951A-476D-9FA8-5AA0EDCB74B1",
+      "localizations" : [
+        {
+          "locale" : "en_US",
+          "name" : "FridgeChef Premium"
+        }
+      ],
+      "name" : "FridgeChef Premium"
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

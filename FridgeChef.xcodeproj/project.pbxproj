@@ -27,11 +27,27 @@
 		AD7862D02F57F97D003BCCA1 /* FridgeChef.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FridgeChef.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AD7862DD2F57F97F003BCCA1 /* FridgeChefTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FridgeChefTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		AD7862E72F57F97F003BCCA1 /* FridgeChefUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FridgeChefUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD964B862F60B74800B07979 /* FridgeChef.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = FridgeChef.storekit; sourceTree = "<group>"; };
+		AD964B872F60B90000B07979 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
+		AD964B882F60B90000B07979 /* Secrets.local.example.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.local.example.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		AD7863A22F58C33E003BCCA1 /* Exceptions for "FridgeChef" folder in "FridgeChef" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = AD7862CF2F57F97D003BCCA1 /* FridgeChef */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		AD7862D22F57F97D003BCCA1 /* FridgeChef */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AD7863A22F58C33E003BCCA1 /* Exceptions for "FridgeChef" folder in "FridgeChef" target */,
+			);
 			path = FridgeChef;
 			sourceTree = "<group>";
 		};
@@ -79,6 +95,7 @@
 				AD7862E02F57F97F003BCCA1 /* FridgeChefTests */,
 				AD7862EA2F57F97F003BCCA1 /* FridgeChefUITests */,
 				AD7862D12F57F97D003BCCA1 /* Products */,
+				AD964B852F60B73B00B07979 /* Config */,
 			);
 			sourceTree = "<group>";
 		};
@@ -90,6 +107,16 @@
 				AD7862E72F57F97F003BCCA1 /* FridgeChefUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		AD964B852F60B73B00B07979 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				AD964B862F60B74800B07979 /* FridgeChef.storekit */,
+				AD964B872F60B90000B07979 /* Secrets.xcconfig */,
+				AD964B882F60B90000B07979 /* Secrets.local.example.xcconfig */,
+			);
+			path = Config;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -390,13 +417,20 @@
 		};
 		AD7862F22F57F97F003BCCA1 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = AD964B872F60B90000B07979 /* Secrets.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BCV266KTD8;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FridgeChef/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FridgeChef;
+				INFOPLIST_KEY_NSCameraUsageDescription = "FridgeChef uses the camera to scan your fridge and turn what you have into recipe ideas.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "FridgeChef lets you add existing fridge photos from your library when you do not want to use the camera.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -407,8 +441,9 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.benjaminroman.FridgeChef;
+				PRODUCT_BUNDLE_IDENTIFIER = com.benjaminroman.fridgechefai;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -421,13 +456,20 @@
 		};
 		AD7862F32F57F97F003BCCA1 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = AD964B872F60B90000B07979 /* Secrets.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BCV266KTD8;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FridgeChef/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FridgeChef;
+				INFOPLIST_KEY_NSCameraUsageDescription = "FridgeChef uses the camera to scan your fridge and turn what you have into recipe ideas.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "FridgeChef lets you add existing fridge photos from your library when you do not want to use the camera.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -438,8 +480,9 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.benjaminroman.FridgeChef;
+				PRODUCT_BUNDLE_IDENTIFIER = com.benjaminroman.fridgechefai;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -456,6 +499,7 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BCV266KTD8;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				MARKETING_VERSION = 1.0;
@@ -477,6 +521,7 @@
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BCV266KTD8;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				MARKETING_VERSION = 1.0;
@@ -497,6 +542,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BCV266KTD8;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.benjaminroman.FridgeChefUITests;
@@ -516,6 +562,7 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BCV266KTD8;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.benjaminroman.FridgeChefUITests;
